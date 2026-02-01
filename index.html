@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manish Pro Label Maker v7.0</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Playfair+Display:ital,wght@0,700;0,900;1,900&family=Great+Vibes&family=Lobster&family=Montserrat:wght@700;900&family=Dancing+Script:wght@700&family=Pacifico&family=Abril+Fatface&family=UnifrakturMaguntia&family=Righteous&family=Cormorant+Garamond:wght@700&family=Shadows+Into+Light&family=Sacramento&family=Alex+Brush&family=Pinyon+Script&family=Allura&family=Tangerine&family=Parisienne&family=Cookie&family=Rochester&family=Marck+Script&family=Satisfy&family=Courgette&family=Kaushan+Script&family=Damion&family=Yellowtail&family=Grand+Hotel&family=Oleo+Script&family=Bad+Script&family=Calligraffitti&family=Homemade+Apple&family=Italianno&family=Jim+Nightshade&family=Mrs+Saint+Delafield&family=Rouge+Script&family=Arizonia&display=swap" rel="stylesheet">
+    <style>
+        @media print {
+            @page {
+                size: 12in 18in;
+                margin: 0;
+            }
+            body {
+                margin: 0 !important;
+                padding: 0 !important;
+                background: white !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-sheet {
+                page-break-after: always;
+                width: 12in !important;
+                height: 18in !important;
+                display: grid !important;
+                margin: 0 !important;
+                padding: 0.1in !important;
+                grid-template-columns: repeat(3, 1fr) !important;
+                grid-template-rows: repeat(5, 1fr) !important;
+            }
+        }
+        
+        body {
+            background-color: #05070a;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        .canvas-sheet {
+            width: 12in;
+            height: 18in;
+            background: white;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            margin: 40px auto;
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(5, 1fr);
+            padding: 0.1in;
+            transform-origin: top center;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        svg {
+            shape-rendering: geometricPrecision;
+            text-rendering: geometricPrecision;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+    <!-- Crucial for deployment: Loads the entry point -->
+    <script type="module" src="./index.tsx"></script>
+</body>
+</html>
